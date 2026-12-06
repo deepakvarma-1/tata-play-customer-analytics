@@ -23,7 +23,7 @@ st.caption("Customer | Revenue | Subscription | Support Analytics")
 
 BASE_DIR = Path(__file__).resolve().parent
 
-DB_PATH = BASE_DIR / "data" / "processed" / "tata_play.db"
+DB_PATH = BASE_DIR / "tata_play.db"
 
 
 def load_data():
